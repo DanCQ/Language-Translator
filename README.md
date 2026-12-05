@@ -1,5 +1,7 @@
 # Language Translator
 
+**Live site:** [https://dancq.github.io/Language-Translator/](https://dancq.github.io/Language-Translator/)
+
 <a href="https://universal-language-translator.pages.dev/" target="_blank">Universal Language Translator</a>
 
 --UNdeR CoNSTructiON-- <br>
